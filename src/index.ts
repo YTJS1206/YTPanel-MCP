@@ -6,7 +6,7 @@ import { getArgValue, validateServerArg, validateTokenArg } from "./helper.js";
 import { tools } from "./tools/index.js";
 
 const server = new McpServer({
-  name: "opanel-mcp",
+  name: "ytpanel-mcp",
   version: "1.0.0",
 });
 
@@ -72,7 +72,7 @@ async function main() {
   // Run the server
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("OPanel MCP Server running on stdio");
+  console.error("YTPanel MCP Server running on stdio");
 }
 
 main().catch((error) => {

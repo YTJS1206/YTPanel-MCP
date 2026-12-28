@@ -1,29 +1,26 @@
-# OPanel MCP
+# YTPanel MCP
 
-OPanel MCP Server for AI agents
+YTPanel MCP Server for AI agents
 
-<a href="https://glama.ai/mcp/servers/@opanel-mc/opanel-mcp">
-  <img width="380" height="200" src="https://glama.ai/mcp/servers/@opanel-mc/opanel-mcp/badge" alt="OPanel MCP server" />
-</a>
 
 ## Description
 
-`opanel-mcp` is a MCP server for OPanel. After connecting it to an AI agent, you can manage common Minecraft server tasks with simple prompts instead of manually clicking through the panel.
+`ytpanel-mcp` is a MCP server for YTPanel. After connecting it to an AI agent, you can manage common Minecraft server tasks with simple prompts instead of manually clicking through the panel.
 
 ## Usage
 
 ### Prerequisites
 
-- A running OPanel instance
-- An enabled OPanel MCP token
-- HTTPS access to your OPanel endpoint (required for non-local connections)
+- A running YTPanel instance
+- An enabled YTPanel MCP token
+- HTTPS access to your YTPanel endpoint (required for non-local connections)
 - Node.js 18+ and npm
 
 ### Getting Started
 
-1. Follow the [Official Docs](https://opanel.cn/docs/quick-start.html) to deploy OPanel.
+1. Deploy YTPanel and read its [README](https://github.com/YTJS1206/YTPanel#readme).
 
-2. Set up HTTPS for your OPanel endpoint.
+2. Set up HTTPS for your YTPanel endpoint.
 
 Configure HTTPS with a reverse proxy (for example Nginx/Caddy) or another TLS solution.
 
@@ -34,7 +31,7 @@ Configure HTTPS with a reverse proxy (for example Nginx/Caddy) or another TLS so
 >
 > If your server URL is remote and not HTTPS, connection will be rejected.
 
-3. In OPanel, open the MCP page, generate a new access token, and enable MCP.
+3. In YTPanel, open the MCP page, generate a new access token, and enable MCP.
 
 4. Install the MCP server.
 
@@ -43,10 +40,11 @@ Add the following config to your MCP client, and modify the arguments to match y
 ```json
 {
   "mcpServer": {
-    "opanel": {
+    "ytpanel": {
       "command": "npx",
       "args": [
-        "opanel-mcp@latest",
+        "-y",
+        "github:YTJS1206/YTPanel-MCP",
         "--server", "...",
         "--token", "..."
       ]
@@ -56,7 +54,7 @@ Add the following config to your MCP client, and modify the arguments to match y
 ```
 
 **Arguments:**
-- `--server`: Your OPanel URL, such as `https://example.com:3000`
+- `--server`: Your YTPanel URL, such as `https://example.com:3000`
 - `--token`: Your MCP Access Token generated in the MCP page
 
 ## Development
@@ -74,7 +72,7 @@ This command reads `SERVER` and `TOKEN` from `.env`.
 
 - Treat the MCP token as a secret.
 - Do not commit tokens into Git.
-- Rotate the token in OPanel if you suspect leakage.
+- Rotate the token in YTPanel if you suspect leakage.
 
 ## License
 

@@ -5,7 +5,7 @@ import { ScheduledTask } from "../types.js";
 
 export const getScheduledTasks = defineTool({
   name: "get_scheduled_tasks",
-  description: "Get the list of scheduled tasks currently registered on OPanel.",
+  description: "Get the list of scheduled tasks currently registered on YTPanel.",
   input: {},
   output: {
     tasks: z
@@ -26,7 +26,7 @@ export const getScheduledTasks = defineTool({
           .boolean()
           .describe("Whether the scheduled task is enabled or not.")
       }))
-      .describe("The list of scheduled tasks currently registered on OPanel.")
+      .describe("The list of scheduled tasks currently registered on YTPanel.")
   },
   handler: async () => {
     return await sendGetRequest<{ tasks: ScheduledTask[] }>("/api/tasks");
@@ -35,7 +35,7 @@ export const getScheduledTasks = defineTool({
 
 export const createScheduledTask = defineTool({
   name: "create_scheduled_task",
-  description: "Create a new scheduled task on OPanel.",
+  description: "Create a new scheduled task on YTPanel.",
   input: {
     name: z
       .string()
@@ -60,7 +60,7 @@ export const createScheduledTask = defineTool({
 
 export const editScheduledTask = defineTool({
   name: "edit_scheduled_task",
-  description: "Edit an existing scheduled task on OPanel.",
+  description: "Edit an existing scheduled task on YTPanel.",
   input: {
     id: z
       .string()
@@ -85,7 +85,7 @@ export const editScheduledTask = defineTool({
 
 export const toggleScheduledTask = defineTool({
   name: "toggle_scheduled_task",
-  description: "Enable or disable a scheduled task on OPanel.",
+  description: "Enable or disable a scheduled task on YTPanel.",
   input: {
     id: z
       .string()
@@ -103,7 +103,7 @@ export const toggleScheduledTask = defineTool({
 
 export const deleteScheduledTask = defineTool({
   name: "delete_scheduled_task",
-  description: "Delete a scheduled task on OPanel.",
+  description: "Delete a scheduled task on YTPanel.",
   input: {
     id: z
       .string()

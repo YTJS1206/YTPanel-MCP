@@ -1,29 +1,30 @@
 {
-  "name": "opanel-mcp",
+  "name": "ytpanel-mcp",
   "version": "0.1.4",
-  "description": "OPanel MCP Server for AI agents",
+  "description": "YTPanel MCP Server for AI agents",
   "main": "./build/index.js",
   "type": "module",
   "bin": {
-    "opanel-mcp": "./build/index.js"
+    "ytpanel-mcp": "./build/index.js"
   },
   "files": [
     "build"
   ],
   "scripts": {
     "dev": "node scripts/run-inspector-dev.mjs",
-    "build": "tsc"
+    "build": "tsc",
+    "prepare": "npm run build"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/opanel-mc/opanel-mcp.git"
+    "url": "git+https://github.com/YTJS1206/YTPanel-MCP.git"
   },
   "author": "NriotHrreion",
   "license": "MPL-2.0",
   "bugs": {
-    "url": "https://github.com/opanel-mc/opanel-mcp/issues"
+    "url": "https://github.com/YTJS1206/YTPanel-MCP/issues"
   },
-  "homepage": "https://github.com/opanel-mc/opanel-mcp#readme",
+  "homepage": "https://github.com/YTJS1206/YTPanel-MCP#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",
     "axios": "^1.13.5",

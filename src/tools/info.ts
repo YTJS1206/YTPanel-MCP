@@ -51,7 +51,7 @@ interface ServerPropertiesResponse {
 
 export const getInfo = defineTool({
   name: "get_info",
-  description: "Get basic info of the Minecraft server that OPanel is running on, such as motd, port, in-game time or server system information.",
+  description: "Get basic info of the Minecraft server that YTPanel is running on, such as motd, port, in-game time or server system information.",
   input: {},
   output: {
     serverType: z
