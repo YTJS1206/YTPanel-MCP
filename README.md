@@ -74,6 +74,10 @@ This command reads `SERVER` and `TOKEN` from `.env`.
 - Do not commit tokens into Git.
 - Rotate the token in YTPanel if you suspect leakage.
 
+## Attribution
+
+This repository is based on [OPanel MCP](https://github.com/opanel-mc/opanel-mcp), licensed under MPL-2.0. This version renames the package to YTPanel MCP; the original copyright and license notices are retained.
+
 ## License
 
 [MPL-2.0](./LICENSE)
